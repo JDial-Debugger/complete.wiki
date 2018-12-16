@@ -4,7 +4,7 @@ For deploying to Matt's instance, contact Matt at kramer22@wisc.edu to get permi
 
 To deploy on AWS, edit VagrantFile to contain:
 
-`require 'vagrant-aws'
+require 'vagrant-aws'
 
 Vagrant.configure(2) do |config|
   config.vm.define "aws", autostart: false do |aws_vm|
@@ -23,7 +23,7 @@ Vagrant.configure(2) do |config|
   end
 
 end
-`
+
 You may need to change some of these values in the Vagrant file depending on your AWS EC2 instance.
 
 You will also need to set the following environmental variables to your secret key info provided from AWS:
