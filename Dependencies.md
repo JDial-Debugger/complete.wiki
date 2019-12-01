@@ -14,6 +14,9 @@ sketch-1.6.7/`. If errors are encountered with Sketch, a common solution is to b
 sketch-1.6.7/README`.
 JDial invokes the Sketch executable in `backend/suggestion/JDial-debugger/SkechObject/src/CallSketch.java`
 
+### [ANTLR](https://www.antlr.org/)
+ANTLR is a parser generator and is used to create a parser for exectuion trace JSON, and a lightweight Java parser. The JSON parser is located in `backend/suggest/JDial-debugger/SkechObject/src/jsonparser`. It is unclear to me why a custom parser was used for translating the JSON when there are libraries like [gson](https://github.com/google/gson) out there. For the Java parser, the corresponding parse tree that is generated is then traversed to modify it in a way that can be inputted to Sketch. The Java parser is located in `backend/suggest/JDial-debugger/SketchObject/src/jsonparser`.
+
 
 
 **This page is incomplete**
