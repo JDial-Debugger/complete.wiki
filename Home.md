@@ -1,6 +1,3 @@
-# This wiki is largely incomplete and is currently in the process of being updated. 
+# Welcome to the JDial Wiki!
 
-### This wiki should:
-* Provide instructions for getting the full stack of JDial to run on one's local machine
-* Provide instructions for how to deploy the project to the cloud
-* Outline the backend and frontend architecture
+Check out the tabs on the right to get started.
