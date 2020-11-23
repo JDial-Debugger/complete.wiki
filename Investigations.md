@@ -6,3 +6,7 @@ The JDI is a component of the larger [Java Platform Debugger Architecture](https
 The JDI enables a way to connect to a virtual machine running the debuggee process. Once connected, the interface provides methods for receiving events from the debuggee process, such as a breakpoint being hit, or sending requests to the debuggee process such as request to reveal the value of a variable.
 ## How we use it
 ...Coming soon
+
+# IntelliJ SDK (Writing plugins for the IntelliJ IDE)
+## PSI
+The IntelliJ SDK provides an API for interacting with the ASTs of documents in many different languages called PSI. All of the source code for these interfaces are available online but unfortunately there is no documentation for them. 
